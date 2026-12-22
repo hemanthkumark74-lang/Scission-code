@@ -1,0 +1,17 @@
+Latin square graphs of the groups of order 12 (n=144 vertices, degree 33); time 299s
+   Z12      edge orbits: 5
+   Z6xZ2    edge orbits: 3
+   A4       edge orbits: 2
+   D6       edge orbits: 4
+   Dic3     edge orbits: 4
+   Z12     vs Z6xZ2  : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   Z12     vs A4     : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   Z12     vs D6     : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   Z12     vs Dic3   : Sc[phi_bt] equal      dSc DIFFERENT
+   Z6xZ2   vs A4     : Sc[phi_bt] equal      dSc DIFFERENT
+   Z6xZ2   vs D6     : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   Z6xZ2   vs Dic3   : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   A4      vs D6     : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   A4      vs Dic3   : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   D6      vs Dic3   : Sc[phi_bt] DIFFERENT  dSc DIFFERENT
+   (dSc is an isomorphism invariant, so every DIFFERENT in the dSc column proves the two graphs are non-isomorphic.)

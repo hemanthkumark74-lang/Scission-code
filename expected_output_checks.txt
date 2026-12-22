@@ -1,0 +1,31 @@
+OK   phi_bt: all-paths definition = Floyd-Warshall = threshold sweep, and fast and plain dSc agree (40 random graphs, 4-9 vertices)
+OK   Example (two trees, values 27 and 28, scission profiles) and the worked dSc(T1)
+OK   phi_bt(P_k) = (k-1)(k-2) for k = 2..11
+OK   Theorem (regular graphs): phi_bt = k(C(n,2)-m) on random connected regular graphs
+OK   Proposition (one deletion), both the general formula and the SRG formula with c4(e), on 8 strongly regular graphs: K33, Petersen, Paley13, Paley29, Rook 5x5, Rook 4x4, Shrikhande, T(8)
+     K33 minus one edge: phi_bt = 19 (3 x 7 = 21 would be 'constant'; formula gives 19)
+     K23 (2-connected, not regular): beta = 2 for the pair of degree-3 vertices, beta = 3 for the 3 pairs of degree-2 vertices, phi_bt = 11
+OK   phi_bt is NOT 'one constant per non-adjacent pair' on 2-connected graphs that are not regular (K33 minus an edge = 19, K23 = 11)
+OK   Theorem (two deletions): phi_bt(G-e-f) = k(C(n,2)-m+2) - |Q| - |R|, 150 random edge pairs in each of 5 strongly regular graphs
+      K33 distinct profiles of G-e over all edges: 1
+      Petersen distinct profiles of G-e over all edges: 1
+      Rook 4x4 distinct profiles of G-e over all edges: 1
+      Shrikhande distinct profiles of G-e over all edges: 1
+      T(8) distinct profiles of G-e over all edges: 1
+OK   profiles of G-e over all edges computed (1 = edge-transitive behaviour; Shrikhande and Rook are checked, others printed above)
+
+SRG(16,6,2,2): Rook 4x4 vs Shrikhande  (2 graphs, dSc took 0s)
+   graphs 0,1: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+
+SRG(28,12,6,4): T(8) and the three Chang graphs  (4 graphs, dSc took 16s)
+   graphs 0,1: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+   graphs 0,2: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+   graphs 0,3: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+   graphs 1,2: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+   graphs 1,3: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+   graphs 2,3: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+
+SRG(25,12,5,6): two Latin square graphs of order 5  (2 graphs, dSc took 6s)
+   graphs 0,1: Sc[phi_bt] DIFFERENT;  dSc DIFFERENT
+
+All checks finished.

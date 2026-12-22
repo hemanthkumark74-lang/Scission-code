@@ -1,0 +1,7 @@
+11117 connected graphs on 8 vertices (4s)
+adjacency spectrum        : 10423 733 (distinct values, blind pairs)
+subgraph centrality       : 11117 0
+Sc and dSc computed in 127s
+Sc[phi_bt]                : 11073 44
+(Sc[phi_bt], spectrum)    : 11117 0
+dSc                       : 11117 0
